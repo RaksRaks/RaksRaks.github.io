@@ -187,9 +187,9 @@ projectCards.forEach(card => {
 });
 
 // Console Message
-console.log('%c👋 Welcome to Moloko Rakumako\'s Portfolio!', 'color: #6F4E37; font-size: 20px; font-weight: bold;');
-console.log('%cInterested in working together? Let\'s connect!', 'color: #A0826D; font-size: 14px;');
-console.log('%c📧 mraksunator@gmail.com', 'color: #F5E6D3; font-size: 12px;');
+console.log('%c👋 Welcome to Moloko Rakumako\'s Portfolio!', 'color: #999999; font-size: 20px; font-weight: bold;');
+console.log('%cInterested in working together? Let\'s connect!', 'color: #CCCCCC; font-size: 14px;');
+console.log('%c📧 mraksunator@gmail.com', 'color: #FFFFFF; font-size: 12px;');
 
 // Project Details Toggle
 const detailButtons = document.querySelectorAll('.btn-details');

@@ -1,20 +1,20 @@
-/* Navy & Gold Theme Portfolio */
-/* Color Palette: Deep Navy, Mid Navy, Gold Accent, Cream */
+/* Monochrome Dream Theme Portfolio */
+/* Color Palette: Pure Black, Charcoal, Mid Grey, Silver, Light Grey, White */
 
 :root {
-    --dark-bg: #0A1A2A;
-    --darker-bg: #071320;
-    --medium-brown: #17324A;
-    --warm-brown: #B08D57;
-    --light-brown: #c9a97a;
-    --accent-brown: #B08D57;
-    --cream: #F2EDE3;
-    --light-cream: #F2EDE3;
-    --text-light: #F2EDE3;
-    --text-muted: #a8b8c8;
-    --gradient-1: linear-gradient(135deg, #B08D57 0%, #c9a97a 100%);
-    --gradient-2: linear-gradient(135deg, #17324A 0%, #0A1A2A 100%);
-    --shadow-warm: 0 10px 40px rgba(176, 141, 87, 0.3);
+    --dark-bg: #111111;
+    --darker-bg: #000000;
+    --medium-brown: #333333;
+    --warm-brown: #999999;
+    --light-brown: #CCCCCC;
+    --accent-brown: #999999;
+    --cream: #FFFFFF;
+    --light-cream: #FFFFFF;
+    --text-light: #FFFFFF;
+    --text-muted: #999999;
+    --gradient-1: linear-gradient(135deg, #666666 0%, #999999 100%);
+    --gradient-2: linear-gradient(135deg, #333333 0%, #000000 100%);
+    --shadow-warm: 0 10px 40px rgba(153, 153, 153, 0.3);
     --shadow-dark: 0 5px 20px rgba(0, 0, 0, 0.5);
 }
 
@@ -124,12 +124,12 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    background: rgba(10, 26, 42, 0.95);
+    background: rgba(0, 0, 0, 0.95);
     backdrop-filter: blur(10px);
     padding: 1rem 0;
     z-index: 1000;
     transition: all 0.3s ease;
-    border-bottom: 1px solid rgba(176, 141, 87, 0.2);
+    border-bottom: 1px solid rgba(153, 153, 153, 0.2);
 }
 
 .navbar.scrolled {
@@ -246,7 +246,7 @@ body {
 
 .floater {
     position: absolute;
-    color: #F2EDE3;
+    color: #CCCCCC;
     font-family: 'Segoe UI', monospace;
     font-weight: 400;
     pointer-events: none;
@@ -276,7 +276,7 @@ body {
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    border: 1.5px solid #F2EDE3;
+    border: 1.5px solid #CCCCCC;
     opacity: 0.06;
     background: transparent;
 }
@@ -285,7 +285,7 @@ body {
     width: 110px;
     height: 110px;
     border-radius: 50%;
-    border: 1.5px solid #B08D57;
+    border: 1.5px solid #666666;
     opacity: 0.07;
     background: transparent;
 }
@@ -294,7 +294,7 @@ body {
 .floater-line {
     width: 80px;
     height: 1.5px;
-    background: #F2EDE3;
+    background: #CCCCCC;
     opacity: 0.07;
     transform: rotate(45deg);
 }
@@ -350,13 +350,13 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background: rgba(176, 141, 87, 0.15);
+    background: rgba(153, 153, 153, 0.15);
     padding: 8px 20px;
     border-radius: 50px;
     font-size: 0.9rem;
     color: var(--light-cream);
     margin-bottom: 1.5rem;
-    border: 1px solid rgba(176, 141, 87, 0.3);
+    border: 1px solid rgba(153, 153, 153, 0.3);
 }
 
 .pulse-dot {
@@ -453,7 +453,7 @@ body {
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 15px 50px rgba(176, 141, 87, 0.4);
+    box-shadow: 0 15px 50px rgba(153, 153, 153, 0.4);
 }
 
 .btn-secondary {
@@ -479,12 +479,12 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(176, 141, 87, 0.15);
+    background: rgba(153, 153, 153, 0.15);
     border-radius: 50%;
     color: var(--cream);
     font-size: 1.2rem;
     transition: all 0.3s ease;
-    border: 1px solid rgba(176, 141, 87, 0.3);
+    border: 1px solid rgba(153, 153, 153, 0.3);
 }
 
 .social-link:hover {
@@ -554,14 +554,14 @@ body {
 
 .floating-card {
     position: absolute;
-    background: rgba(23, 50, 74, 0.92);
+    background: rgba(51, 51, 51, 0.92);
     backdrop-filter: blur(10px);
     padding: 15px 25px;
     border-radius: 15px;
     display: flex;
     align-items: center;
     gap: 10px;
-    border: 1px solid rgba(176, 141, 87, 0.35);
+    border: 1px solid rgba(153, 153, 153, 0.35);
     box-shadow: var(--shadow-dark);
     animation: floatCard 3s infinite ease-in-out;
 }
@@ -732,15 +732,15 @@ section {
 .stat-item {
     text-align: center;
     padding: 2rem;
-    background: rgba(176, 141, 87, 0.08);
+    background: rgba(153, 153, 153, 0.08);
     border-radius: 15px;
-    border: 1px solid rgba(176, 141, 87, 0.2);
+    border: 1px solid rgba(153, 153, 153, 0.2);
     transition: all 0.3s ease;
 }
 
 .stat-item:hover {
     transform: translateY(-10px);
-    background: rgba(176, 141, 87, 0.15);
+    background: rgba(153, 153, 153, 0.15);
     box-shadow: var(--shadow-warm);
 }
 
@@ -767,7 +767,7 @@ section {
     background: var(--medium-brown);
     padding: 2.5rem;
     border-radius: 20px;
-    border: 1px solid rgba(176, 141, 87, 0.2);
+    border: 1px solid rgba(153, 153, 153, 0.2);
     transition: all 0.3s ease;
     text-align: center;
 }
@@ -806,12 +806,12 @@ section {
 }
 
 .skill-list span {
-    background: rgba(176, 141, 87, 0.12);
+    background: rgba(153, 153, 153, 0.12);
     padding: 8px 16px;
     border-radius: 20px;
     font-size: 0.9rem;
     color: var(--light-cream);
-    border: 1px solid rgba(176, 141, 87, 0.25);
+    border: 1px solid rgba(153, 153, 153, 0.25);
     transition: all 0.3s ease;
 }
 
@@ -836,7 +836,7 @@ section {
     background: var(--dark-bg);
     padding: 2.5rem;
     border-radius: 20px;
-    border: 1px solid rgba(176, 141, 87, 0.2);
+    border: 1px solid rgba(153, 153, 153, 0.2);
     transition: all 0.3s ease;
     position: relative;
     overflow: hidden;
@@ -870,7 +870,7 @@ section {
     right: 20px;
     font-size: 4rem;
     font-weight: 700;
-    color: rgba(176, 141, 87, 0.08);
+    color: rgba(153, 153, 153, 0.08);
 }
 
 .project-icon {
@@ -914,12 +914,12 @@ section {
 }
 
 .project-tags span {
-    background: rgba(176, 141, 87, 0.12);
+    background: rgba(153, 153, 153, 0.12);
     padding: 6px 14px;
     border-radius: 15px;
     font-size: 0.85rem;
     color: var(--light-cream);
-    border: 1px solid rgba(176, 141, 87, 0.25);
+    border: 1px solid rgba(153, 153, 153, 0.25);
 }
 
 .project-link {
@@ -985,7 +985,7 @@ section {
     background: var(--medium-brown);
     padding: 2rem;
     border-radius: 15px;
-    border: 1px solid rgba(176, 141, 87, 0.2);
+    border: 1px solid rgba(153, 153, 153, 0.2);
     width: calc(100% - 60px);
     margin-right: 40px;
     transition: all 0.3s ease;
@@ -1068,7 +1068,7 @@ section {
     background: var(--dark-bg);
     padding: 2rem;
     border-radius: 15px;
-    border: 1px solid rgba(176, 141, 87, 0.2);
+    border: 1px solid rgba(153, 153, 153, 0.2);
     transition: all 0.3s ease;
 }
 
@@ -1113,7 +1113,7 @@ section {
     background: var(--darker-bg);
     padding: 2rem 20px;
     text-align: center;
-    border-top: 1px solid rgba(176, 141, 87, 0.2);
+    border-top: 1px solid rgba(153, 153, 153, 0.2);
 }
 
 .footer p {
@@ -1188,12 +1188,12 @@ section {
         left: -100%;
         top: 70px;
         flex-direction: column;
-        background: rgba(10, 26, 42, 0.98);
+        background: rgba(0, 0, 0, 0.98);
         width: 100%;
         text-align: center;
         transition: left 0.3s ease;
         padding: 2rem 0;
-        border-top: 1px solid rgba(176, 141, 87, 0.2);
+        border-top: 1px solid rgba(153, 153, 153, 0.2);
     }
 
     .nav-menu.active {
@@ -1353,7 +1353,7 @@ section {
     background: var(--medium-brown);
     padding: 2.5rem;
     border-radius: 20px;
-    border: 1px solid rgba(176, 141, 87, 0.2);
+    border: 1px solid rgba(153, 153, 153, 0.2);
     transition: all 0.3s ease;
     text-align: center;
 }
@@ -1402,10 +1402,10 @@ section {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: rgba(176, 141, 87, 0.12);
+    background: rgba(153, 153, 153, 0.12);
     padding: 8px 20px;
     border-radius: 25px;
-    border: 1px solid rgba(176, 141, 87, 0.3);
+    border: 1px solid rgba(153, 153, 153, 0.3);
     color: var(--light-cream);
     font-size: 0.9rem;
     font-weight: 600;
@@ -1437,15 +1437,15 @@ section {
     width: 4px;
 }
 .fnb-courses-list::-webkit-scrollbar-track {
-    background: rgba(176, 141, 87, 0.08);
+    background: #333333;
     border-radius: 2px;
 }
 .fnb-courses-list::-webkit-scrollbar-thumb {
-    background: var(--warm-brown);
+    background: #666666;
     border-radius: 2px;
 }
 .fnb-courses-list::-webkit-scrollbar-thumb:hover {
-    background: var(--cream);
+    background: #CCCCCC;
 }
 
 .fnb-courses-list li {
@@ -1454,14 +1454,14 @@ section {
     gap: 0.75rem;
     padding: 0.75rem 0.9rem;
     border-radius: 10px;
-    background: rgba(176, 141, 87, 0.07);
-    border: 1px solid rgba(176, 141, 87, 0.15);
+    background: rgba(153, 153, 153, 0.07);
+    border: 1px solid rgba(153, 153, 153, 0.15);
     margin-bottom: 0.6rem;
     transition: all 0.2s ease;
 }
 
 .fnb-courses-list li:hover {
-    background: rgba(176, 141, 87, 0.14);
+    background: rgba(153, 153, 153, 0.14);
     transform: translateX(4px);
 }
 
@@ -1519,33 +1519,33 @@ section {
 }
 
 .cert-subcourses::-webkit-scrollbar-track {
-    background: rgba(176, 141, 87, 0.08);
+    background: #333333;
     border-radius: 10px;
 }
 
 .cert-subcourses::-webkit-scrollbar-thumb {
-    background: var(--warm-brown);
+    background: #666666;
     border-radius: 10px;
 }
 
 .cert-subcourses::-webkit-scrollbar-thumb:hover {
-    background: var(--light-brown);
+    background: #CCCCCC;
 }
 
 .subcourse-item {
     display: flex;
     gap: 1rem;
     align-items: flex-start;
-    background: rgba(176, 141, 87, 0.08);
+    background: rgba(153, 153, 153, 0.08);
     padding: 1rem;
     border-radius: 10px;
     margin-bottom: 0.8rem;
-    border: 1px solid rgba(176, 141, 87, 0.15);
+    border: 1px solid rgba(153, 153, 153, 0.15);
     transition: all 0.3s ease;
 }
 
 .subcourse-item:hover {
-    background: rgba(176, 141, 87, 0.15);
+    background: rgba(153, 153, 153, 0.15);
     transform: translateX(5px);
 }
 
@@ -1590,7 +1590,7 @@ section {
     margin: 0 auto;
     background: var(--medium-brown);
     border-radius: 20px;
-    border: 1px solid rgba(176, 141, 87, 0.2);
+    border: 1px solid rgba(153, 153, 153, 0.2);
     overflow: hidden;
 }
 
@@ -1599,8 +1599,8 @@ section {
     align-items: center;
     gap: 2rem;
     padding: 2.5rem;
-    background: rgba(176, 141, 87, 0.08);
-    border-bottom: 1px solid rgba(176, 141, 87, 0.2);
+    background: rgba(153, 153, 153, 0.08);
+    border-bottom: 1px solid rgba(153, 153, 153, 0.2);
     flex-wrap: wrap;
 }
 
@@ -1636,8 +1636,8 @@ section {
 
 .edu-badge {
     display: inline-block;
-    background: rgba(176, 141, 87, 0.12);
-    border: 1px solid rgba(176, 141, 87, 0.25);
+    background: rgba(153, 153, 153, 0.12);
+    border: 1px solid rgba(153, 153, 153, 0.25);
     color: var(--light-cream);
     padding: 4px 14px;
     border-radius: 20px;
@@ -1693,8 +1693,8 @@ section {
 }
 
 .module-list span {
-    background: rgba(176, 141, 87, 0.1);
-    border: 1px solid rgba(176, 141, 87, 0.2);
+    background: rgba(153, 153, 153, 0.1);
+    border: 1px solid rgba(153, 153, 153, 0.2);
     color: var(--text-muted);
     padding: 5px 12px;
     border-radius: 15px;
@@ -1703,7 +1703,7 @@ section {
 }
 
 .module-list span:hover {
-    background: rgba(176, 141, 87, 0.22);
+    background: rgba(153, 153, 153, 0.22);
     color: var(--cream);
 }
 
@@ -1712,8 +1712,8 @@ section {
     align-items: center;
     gap: 1.5rem;
     padding: 1.5rem 2.5rem;
-    background: linear-gradient(135deg, rgba(176, 141, 87, 0.18) 0%, rgba(43, 85, 110, 0.15) 100%);
-    border-top: 1px solid rgba(176, 141, 87, 0.3);
+    background: linear-gradient(135deg, rgba(153, 153, 153, 0.18) 0%, rgba(51, 51, 51, 0.15) 100%);
+    border-top: 1px solid rgba(153, 153, 153, 0.3);
     flex-wrap: wrap;
 }
 
